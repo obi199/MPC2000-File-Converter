@@ -1,4 +1,4 @@
-# MPC2000-File-Converter
+# MPC2000 File Converter
 
 Command Line Tool that converts wave files (Mono/Stereo) to SND (MPC 2000) files. <br/>
 To convert wave files to 16bit 44100hz wave use "mpc2000converter" with arguments: <br/>

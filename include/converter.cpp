@@ -361,6 +361,11 @@ string read_write_wav(const char* fname)
         return "error";
     }
 
+    for (int i = 0; i < totalOutSamples; i++) {
+        if (buffer_out[i] > 1.0f) buffer_out[i] = 1.0f;
+        else if (buffer_out[i] < -1.0f) buffer_out[i] = -1.0f;
+    }
+
     int channels = numChannels;
     int format = SF_FORMAT_WAV | SF_FORMAT_PCM_16; //SF_FORMAT_FLOAT SF_FORMAT_PCM_16
     int srate = 44100;
